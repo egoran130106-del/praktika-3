@@ -1,3 +1,4 @@
+// Практика 3, часть 2
 public class Circle {
     private double radius;
     private static int numberOfObjects;

@@ -1,3 +1,4 @@
+// Практика 3, часть 3
 import java.awt.BorderLayout;
 import javax.swing.JComboBox;
 import javax.swing.JFrame;

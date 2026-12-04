@@ -1,3 +1,4 @@
+// Практика 3, часть 3
 import java.awt.BorderLayout;
 import java.awt.GridLayout;
 import javax.swing.JButton;

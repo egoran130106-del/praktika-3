@@ -1,3 +1,4 @@
+// Практика 3, часть 1
 import javax.swing.ImageIcon;
 import javax.swing.JFrame;
 import javax.swing.JLabel;

@@ -1,3 +1,4 @@
+// Практика 3, часть 2
 import java.util.Date;
 
 public class StaticTasks {

@@ -1,3 +1,4 @@
+// Практика 3, часть 2
 public class StopWatch {
     private long startTime;
     private long endTime;
